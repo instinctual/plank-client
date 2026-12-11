@@ -1,14 +1,15 @@
 # PLANK Client
 
+**PLANK development has moved.** The Ubuntu and macOS desktop Client is maintained in the
+[PLANK repository](https://github.com/instinctual/plank/tree/main/apps/client).
+Open new issues and pull requests in [instinctual/plank](https://github.com/instinctual/plank).
+This repository preserves the original commits and release references. The Apple-native pilot branches
+and their coordination discussion remain available here as checkpoints.
+
 PLANK Client is the desktop application for connecting to PLANK workstations
 from Ubuntu or macOS. It provides low-latency video, audio and input for creative
 work and general remote desktop use, with attention to color precision, tablets
 and multi-display workflows.
-
-This repository contains the shared Client source. The
-[main PLANK repository](https://github.com/instinctual/plank) supplies its pinned
-dependencies, native transport, packaging, releases and build instructions.
-PLANK Linux and macOS Hosts use the same Client application.
 
 [Downloads](https://github.com/instinctual/plank/releases) ·
 [Documentation](https://github.com/instinctual/plank/blob/main/docs/README.md) ·
